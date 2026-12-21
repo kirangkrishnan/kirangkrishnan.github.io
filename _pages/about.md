@@ -13,7 +13,6 @@ I received my B.Tech. degree in Electrical and Electronics Engineering from the 
 
 ## News
 <!-- Add new items at the top: * **Mon YYYY:** what happened -->
-* **Mon YYYY:** Replace this line with your first news item.
 
 ## Current teaching
 * **Teaching assistant** for Control and Automation, and Nonlinear Control Design and Analysis
